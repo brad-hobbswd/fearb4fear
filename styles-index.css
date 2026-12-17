@@ -374,3 +374,12 @@ display:none;
 }
 
 }
+
+
+/* COMPACT SUPPORT FOOTER */
+.footer-support{max-width:680px;margin:0 auto 18px}
+.footer-support p{max-width:680px;margin:0 auto 14px;color:var(--taupe);line-height:1.6}
+.donation-buttons{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:14px 0 0}
+.donate-btn{display:inline-block;padding:10px 20px;border:1px solid var(--gold);border-radius:28px;background:rgba(212,175,55,.12);color:var(--ivory);text-decoration:none;font-size:.9rem;transition:.2s ease}
+.donate-btn:hover{background:var(--gold);color:#111}
+@media(max-width:768px){.donation-buttons{flex-direction:column;align-items:center}.donate-btn{min-width:180px}}
